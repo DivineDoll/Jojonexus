@@ -1,0 +1,26 @@
+version: 2.11.1
+apkFileName: JoJo ASBR (PC nativo).apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+  minSdkVersion: 29
+  targetSdkVersion: 35
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 18
+  versionName: 0.2.13
+sharedLibrary: false
+sparseResources: false
+compactEntries: false
+doNotCompress:
+- arsc
+- dex
+- jpg
+- mp4
+- png
+- webp

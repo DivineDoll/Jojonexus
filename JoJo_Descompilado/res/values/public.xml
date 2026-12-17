@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="color" name="nb_bone" id="0x7f010000" />
+    <public type="color" name="nb_gold" id="0x7f010001" />
+    <public type="color" name="nb_neon" id="0x7f010002" />
+    <public type="color" name="nb_void" id="0x7f010003" />
+    <public type="drawable" name="fundo_shadow" id="0x7f020000" />
+    <public type="drawable" name="ic_storm2" id="0x7f020001" />
+    <public type="drawable" name="jojo_busto_0" id="0x7f020002" />
+    <public type="drawable" name="jojo_busto_1" id="0x7f020003" />
+    <public type="drawable" name="jojo_busto_2" id="0x7f020004" />
+    <public type="drawable" name="jojo_busto_3" id="0x7f020005" />
+    <public type="drawable" name="jojo_busto_4" id="0x7f020006" />
+    <public type="drawable" name="jojo_busto_5" id="0x7f020007" />
+    <public type="drawable" name="jojo_busto_6" id="0x7f020008" />
+    <public type="drawable" name="jojo_busto_7" id="0x7f020009" />
+    <public type="drawable" name="jojo_busto_8" id="0x7f02000a" />
+    <public type="drawable" name="jojo_colagem" id="0x7f02000b" />
+    <public type="drawable" name="jojo_logo" id="0x7f02000c" />
+    <public type="drawable" name="nb_dialog_bg" id="0x7f02000d" />
+    <public type="drawable" name="shadow_jojo" id="0x7f02000e" />
+    <public type="drawable" name="shadow_ll" id="0x7f02000f" />
+    <public type="mipmap" name="ic_asbr" id="0x7f030000" />
+    <public type="mipmap" name="ic_asbr_background" id="0x7f030001" />
+    <public type="mipmap" name="ic_asbr_foreground" id="0x7f030002" />
+    <public type="raw" name="trailer_storm2" id="0x7f040000" />
+    <public type="string" name="app_name" id="0x7f050000" />
+    <public type="style" name="AppTheme" id="0x7f060000" />
+    <public type="style" name="NbDialog" id="0x7f060001" />
+    <public type="xml" name="game_mode_config" id="0x7f070000" />
+</resources>

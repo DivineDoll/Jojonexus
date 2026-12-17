@@ -1,0 +1,62 @@
+.class public final synthetic Lcom/naruto/port/LauncherActivity$$ExternalSyntheticLambda78;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/util/function/Supplier;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/naruto/port/LauncherActivity;
+
+.field public final synthetic f$1:Ljava/util/function/Supplier;
+
+.field public final synthetic f$2:[Ljava/lang/String;
+
+.field public final synthetic f$3:Ljava/lang/String;
+
+.field public final synthetic f$4:I
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/naruto/port/LauncherActivity;Ljava/util/function/Supplier;[Ljava/lang/String;Ljava/lang/String;I)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/naruto/port/LauncherActivity$$ExternalSyntheticLambda78;->f$0:Lcom/naruto/port/LauncherActivity;
+
+    iput-object p2, p0, Lcom/naruto/port/LauncherActivity$$ExternalSyntheticLambda78;->f$1:Ljava/util/function/Supplier;
+
+    iput-object p3, p0, Lcom/naruto/port/LauncherActivity$$ExternalSyntheticLambda78;->f$2:[Ljava/lang/String;
+
+    iput-object p4, p0, Lcom/naruto/port/LauncherActivity$$ExternalSyntheticLambda78;->f$3:Ljava/lang/String;
+
+    iput p5, p0, Lcom/naruto/port/LauncherActivity$$ExternalSyntheticLambda78;->f$4:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final get()Ljava/lang/Object;
+    .locals 4
+
+    .line 0
+    iget-object v0, p0, Lcom/naruto/port/LauncherActivity$$ExternalSyntheticLambda78;->f$0:Lcom/naruto/port/LauncherActivity;
+
+    iget-object v1, p0, Lcom/naruto/port/LauncherActivity$$ExternalSyntheticLambda78;->f$1:Ljava/util/function/Supplier;
+
+    iget-object v2, p0, Lcom/naruto/port/LauncherActivity$$ExternalSyntheticLambda78;->f$2:[Ljava/lang/String;
+
+    iget-object v3, p0, Lcom/naruto/port/LauncherActivity$$ExternalSyntheticLambda78;->f$3:Ljava/lang/String;
+
+    iget p0, p0, Lcom/naruto/port/LauncherActivity$$ExternalSyntheticLambda78;->f$4:I
+
+    invoke-virtual {v0, v1, v2, v3, p0}, Lcom/naruto/port/LauncherActivity;->lambda$escolha$5$com-naruto-port-LauncherActivity(Ljava/util/function/Supplier;[Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

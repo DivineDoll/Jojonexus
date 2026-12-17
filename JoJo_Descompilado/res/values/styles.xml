@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.NoTitleBar.Fullscreen">
+        <item name="android:windowBackground">@color/nb_void</item>
+    </style>
+    <style name="NbDialog" parent="@android:style/Theme.DeviceDefault.Dialog.Alert">
+        <item name="android:colorBackground">@color/nb_void</item>
+        <item name="android:textColorPrimary">@color/nb_bone</item>
+        <item name="android:textColorSecondary">#ffc9d2e6</item>
+        <item name="android:windowBackground">@drawable/nb_dialog_bg</item>
+        <item name="android:textColorAlertDialogListItem">@color/nb_bone</item>
+        <item name="android:colorAccent">@color/nb_neon</item>
+    </style>
+</resources>
