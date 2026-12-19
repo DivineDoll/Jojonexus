@@ -1,0 +1,62 @@
+name: Build APK
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "JoJo_Descompilado/**"
+      - ".github/workflows/build-apk.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Descargar Apktool
+        run: |
+          curl -fL https://github.com/iBotPeaches/Apktool/releases/download/v2.11.1/apktool_2.11.1.jar -o apktool.jar
+
+      - name: Compilar APK
+        run: |
+          java -jar apktool.jar b JoJo_Descompilado -o JoJo_unsigned.apk
+
+      - name: Instalar apksigner
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y apksigner
+
+      - name: Generar clave temporal
+        run: |
+          keytool -genkeypair -keystore temp.keystore \
+            -alias jojonexus -keyalg RSA -keysize 2048 \
+            -validity 10000 -storepass temp1234 \
+            -keypass temp1234 -dname "CN=JoJoNexus"
+
+      - name: Firmar APK
+        run: |
+          apksigner sign \
+            --ks temp.keystore \
+            --ks-key-alias jojonexus \
+            --ks-pass pass:temp1234 \
+            --key-pass pass:temp1234 \
+            --out JoJo_Gsan_firmado.apk \
+            JoJo_unsigned.apk
+          apksigner verify JoJo_Gsan_firmado.apk
+
+      - name: Guardar APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: JoJo-Gsan-firmado
+          path: JoJo_Gsan_firmado.apk
