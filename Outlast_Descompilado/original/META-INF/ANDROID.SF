@@ -1,0 +1,110 @@
+Signature-Version: 1.0
+Created-By: Android Gradle 8.0.2
+SHA-256-Digest-Manifest: YSIAQyrC/7ABH2yLfsnuJq4jZN/f+LLmTKCo+zFkK94=
+X-Android-APK-Signed: 2,3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: 8Kw2lvqlJZoKSsb251Zpv2XS5ys0h5cLAaMDdevlNUc=
+
+Name: classes.dex
+SHA-256-Digest: GkGoJdlCvaX/uGEmY+KYavMFjF0c9D3vGAriPzWuDMw=
+
+Name: classes2.dex
+SHA-256-Digest: gEm4jFzgZNPwdq5LWe/jxcg6+CtDLH/Es3rlVNG4UJM=
+
+Name: lib/arm64-v8a/libFAudio.so
+SHA-256-Digest: 9hGLTWV2tZzzsbdKcupPYl9tPWBgzABmP/IlQx5FMOY=
+
+Name: lib/arm64-v8a/libSDL2.so
+SHA-256-Digest: 1RlQ9E2g42MuNKVYNIc9wrTWxdieKzMjHmY/BTxJ01k=
+
+Name: lib/arm64-v8a/libdxvk_d3d9.so
+SHA-256-Digest: WkYvPXi5+sesbNoTJ+yPMCyniOgM2Qp3PCa91s7cVSw=
+
+Name: lib/arm64-v8a/libdxvk_d3d9_110.so
+SHA-256-Digest: jFNZyZ2WjO+pbgcwyZGVfxdosyhmO/7EPBzah1cl/b0=
+
+Name: lib/arm64-v8a/libdxvk_d3d9_19.so
+SHA-256-Digest: 99GmHRB0USeLPgsjT0yLtINQMFzBGWzyl9fx2IXpRfI=
+
+Name: lib/arm64-v8a/libfile_redirect_hook.so
+SHA-256-Digest: sNnITYwwsEmup5Cv0dJnhuj6v9N8IP98FSz+Hvjb6EQ=
+
+Name: lib/arm64-v8a/libgsl_alloc_hook.so
+SHA-256-Digest: XOHhpoPyRlduNpg+tanYNkhPgbhJBNP7tOUWPvauuk8=
+
+Name: lib/arm64-v8a/libhook_impl.so
+SHA-256-Digest: HP0yu9Jmz2541djAndQ8Qvw3fdw8i0Yl2t/UuP2lL5M=
+
+Name: lib/arm64-v8a/libmain.so
+SHA-256-Digest: LeK09aAan7Z49qAW7ouFpp923UeHvjo5vTjagkJCq9M=
+
+Name: lib/arm64-v8a/libmain_hook.so
+SHA-256-Digest: lR6MSxxirukFtknYolimPeUhJZ2dYx9+dGS2d+bjd9o=
+
+Name: lib/arm64-v8a/libmain_v80.so
+SHA-256-Digest: eOxyEk0aW7vf94BVst3wc7DGLS2AuOTW3Fpfc12Af7U=
+
+Name: lib/arm64-v8a/libturnipprobe.so
+SHA-256-Digest: tFgb5mdIbtHxFdRws+AIeEIr5KZn0kEr12/pELxp6jU=
+
+Name: lib/arm64-v8a/libvulkan_freedreno.so
+SHA-256-Digest: hRwmjPbP1ivU5IPvfXbplNsZwY4Bbe2AucnrHnpR3uM=
+
+Name: lib/arm64-v8a/libvulkan_freedreno_next.so
+SHA-256-Digest: Jo0N3yI0t66JJswZ7vEp2U6PAstQQw1fv/CdtoFA02E=
+
+Name: lib/arm64-v8a/libvulkan_purple.so
+SHA-256-Digest: iBNdiojGxS0CUY8boNYtrhuSznK5rInATm4FzzknhFk=
+
+Name: res/mipmap-anydpi-v26/ic_launcher.xml
+SHA-256-Digest: H14E4ir8Iq/b8RH2oTf6asDYyQMhE0mHDy7wU67Fu5Y=
+
+Name: res/mipmap-hdpi-v4/ic_launcher.png
+SHA-256-Digest: TUGGqu46YUBs3owofpcwqcS6qHwSoAAw8Ly1vb1TF7E=
+
+Name: res/mipmap-hdpi-v4/ic_launcher_bg.png
+SHA-256-Digest: osv1iInkVFJmFkHrE1R3Si6NyQZgjpzHshYJX0/2Xqk=
+
+Name: res/mipmap-hdpi-v4/ic_launcher_fg.png
+SHA-256-Digest: EBsSYBP0Euu8j882/3w+MCtvj4vOsa4kaXzwdwydHmk=
+
+Name: res/mipmap-mdpi-v4/ic_launcher.png
+SHA-256-Digest: 6Vmi5Icob8XtmG1auRN95GbjmzEn2PTGkgP6/2j3HdU=
+
+Name: res/mipmap-mdpi-v4/ic_launcher_bg.png
+SHA-256-Digest: Dfc/a0IKqrpCKvVQ74rbFeRsyYjEHkvlCNOSfil/4ZU=
+
+Name: res/mipmap-mdpi-v4/ic_launcher_fg.png
+SHA-256-Digest: 3d016zYA5tNYKDBtyLu19C5+Y/5XQRtxlsaBCymGi8A=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher.png
+SHA-256-Digest: iYWSgD78UdSSDyNjcDJtkuT+rQEJsUMMBxfx5RQovlE=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher_bg.png
+SHA-256-Digest: aqRtNoLj7e4nfbqlh3B5q120O6ziRGo/I5Hyj+M+wug=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher_fg.png
+SHA-256-Digest: rpUsBEhyi470r/SME9uQ+ZY2CzISDdO8/AjGYoQ1Wpw=
+
+Name: res/mipmap-xxhdpi-v4/ic_launcher.png
+SHA-256-Digest: 8TnucnVRzvLcJlWkzleF7wHQCf0i3bOaXsjVfQVQj98=
+
+Name: res/mipmap-xxhdpi-v4/ic_launcher_bg.png
+SHA-256-Digest: DMfijYmCc113hU2urJCTarPWc3WLTFtiLQX61O9TNng=
+
+Name: res/mipmap-xxhdpi-v4/ic_launcher_fg.png
+SHA-256-Digest: wLq6xoLKs1pTXn0P62EZg66oMqgBw5hjOd5GVVcyH6k=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher.png
+SHA-256-Digest: /p1nb1WeQgZW9I4hKXGIbO7c93Cw8uf/9LTxOIJK5cE=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher_bg.png
+SHA-256-Digest: 1WpYvMy7OmbT5lXApjTeXr99HlcKBelNM2pZLajTDww=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher_fg.png
+SHA-256-Digest: 3ioqoq+xzoX03C4OF76LXbwtPNaEf2zAardQ19o2qPs=
+
+Name: resources.arsc
+SHA-256-Digest: 8aJxexGsPGKywo5zA+s3GmYvMAwy5SxQf+dWesMLUW0=
+

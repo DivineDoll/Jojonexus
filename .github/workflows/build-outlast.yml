@@ -1,0 +1,44 @@
+name: Build Outlast Español
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "Outlast_Descompilado/**"
+      - ".github/workflows/build-outlast.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Descargar Apktool
+        run: |
+          curl -fL https://github.com/iBotPeaches/Apktool/releases/download/v2.11.1/apktool_2.11.1.jar -o apktool.jar
+
+      - name: Compilar
+        run: java -jar apktool.jar b Outlast_Descompilado -o Outlast_unsigned.apk
+
+      - name: Firmar
+        run: |
+          keytool -genkeypair -keystore temp.keystore -alias outlast -keyalg RSA -keysize 2048 -validity 10000 -storepass temp1234 -keypass temp1234 -dname "CN=OutlastES"
+          sudo apt-get update
+          sudo apt-get install -y apksigner
+          apksigner sign --ks temp.keystore --ks-key-alias outlast --ks-pass pass:temp1234 --key-pass pass:temp1234 --out Outlast_Espanol.apk Outlast_unsigned.apk
+          apksigner verify Outlast_Espanol.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Outlast-Espanol
+          path: Outlast_Espanol.apk
