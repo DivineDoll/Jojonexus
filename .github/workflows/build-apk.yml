@@ -13,6 +13,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
@@ -29,10 +30,10 @@ jobs:
 
       - name: Compilar APK
         run: |
-          java -jar apktool.jar b JoJo_Descompilado -o JoJo_ASBR_unsigned.apk
+          java -jar apktool.jar b JoJo_Descompilado -o JoJo_Gsan_modificado.apk
 
       - name: Guardar APK
         uses: actions/upload-artifact@v4
         with:
-          name: JoJo-ASBR-unsigned
-          path: JoJo_ASBR_unsigned.apk
+          name: JoJo-Gsan-modificado
+          path: JoJo_Gsan_modificado.apk

@@ -20,7 +20,7 @@
 
 .field public static final PROFILE:Z = false
 
-.field public static final SELO:Z = true
+.field public static final SELO:Z = false
 
 .field public static final VERSION_CODE:I = 0x12
 
