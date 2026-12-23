@@ -2,10 +2,15 @@ name: Build APK
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - "JoJo_Descompilado/**"
-      - ".github/workflows/build-apk.yml"
+    inputs:
+      directorio:
+        description: 'Directorio del proyecto a compilar (relativo al repo)'
+        required: true
+        default: 'JoJo_Descompilado'
+      firma:
+        description: 'Tipo de firma'
+        required: false
+        default: ''
 
 permissions:
   contents: read
@@ -30,7 +35,7 @@ jobs:
 
       - name: Compilar APK
         run: |
-          java -jar apktool.jar b JoJo_Descompilado -o JoJo_unsigned.apk
+          java -jar apktool.jar b "${{ inputs.directorio }}"- unsigned.apk
 
       - name: Instalar apksigner
         run: |
@@ -51,12 +56,12 @@ jobs:
             --ks-key-alias jojonexus \
             --ks-pass pass:temp1234 \
             --key-pass pass:temp1234 \
-            --out JoJo_Gsan_firmado.apk \
-            JoJo_unsigned.apk
-          apksigner verify JoJo_Gsan_firmado.apk
+            --out "${{ inputs.directorio | replace('_', '') }_GSan_firmado.apk} \
+            "${{ inputs.directorio }}-unsigned.apk"
+          apksigner verify "${{ inputs.directorio | replace('_', '') }_GSan_firmado.apk"
 
       - name: Guardar APK
         uses: actions/upload-artifact@v4
         with:
-          name: JoJo-Gsan-firmado
-          path: JoJo_Gsan_firmado.apk
+          name: ${{ inputs.directorio }}-GSan-firmado
+          path: ${{ inputs.directorio | replace('_', '') }_GSan_firmado.apk
